@@ -1,0 +1,273 @@
+Info: Processing symbol 'BT1:Battery:BatteryHolder_Keystone_1058_1x2032'.
+Info: Processing symbol 'D1:LED_SMD:LED_0805_2012Metric'.
+Info: Processing symbol 'D6:LED_SMD:LED_0805_2012Metric'.
+Info: Processing symbol 'C1:Capacitor_SMD:CP_Elec_5x5.8'.
+Info: Processing symbol 'D2:LED_SMD:LED_0805_2012Metric'.
+Info: Processing symbol 'D3:LED_SMD:LED_0805_2012Metric'.
+Info: Processing symbol 'D7:LED_SMD:LED_0805_2012Metric'.
+Info: Processing symbol 'C2:Capacitor_SMD:C_0805_2012Metric'.
+Info: Processing symbol 'D8:LED_SMD:LED_0805_2012Metric'.
+Info: Processing symbol 'D4:LED_SMD:LED_0805_2012Metric'.
+Info: Processing symbol 'D5:LED_SMD:LED_0805_2012Metric'.
+Info: Processing symbol 'D9:LED_SMD:LED_0805_2012Metric'.
+Info: Processing symbol 'D10:LED_SMD:LED_0805_2012Metric'.
+Info: Processing symbol 'R1:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'R2:Resistor_SMD:R_0805_2012Metric'.
+Info: Processing symbol 'RV1:Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical'.
+Info: Processing symbol 'SW1:Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q'.
+Info: Processing symbol 'U1:Package_SO:SOIC-8_3.9x4.9mm_P1.27mm'.
+Info: Processing symbol 'U2:Package_SO:SOIC-8_3.9x4.9mm_P1.27mm'.
+Connected BT1 pin 2 to GND.
+Add net Net-(BT1-+).
+Connected BT1 pin 1 to Net-(BT1-+).
+Updated BT1 unit metadata.
+Added C1 (footprint 'Capacitor_SMD:CP_Elec_5x5.8').
+Changed REF** reference designator to C1.
+Changed C1 value from CP_Elec_5x5.8 to 10uF.
+Updated C1 symbol association from  to /094f8c5d-9f97-4e95-9fa8-849e9b91116a.
+Updated C1 fields.
+Updated C1 sheetname to '/'.
+Updated C1 sheetfile to 'work.kicad_sch'.
+Updated C1 footprint filters to 'CP_*'.
+Connected C1 pin 2 to GND.
+Add net Net-(C1-Pad1).
+Connected C1 pin 1 to Net-(C1-Pad1).
+Updated C1 unit metadata.
+Added C2 (footprint 'Capacitor_SMD:C_0805_2012Metric').
+Changed REF** reference designator to C2.
+Changed C2 value from C_0805_2012Metric to C_Polarized.
+Updated C2 symbol association from  to /c48f95ab-81d7-4cef-ae1a-e6f6325fe730.
+Updated C2 fields.
+Updated C2 sheetname to '/'.
+Updated C2 footprint filters to 'CP_*'.
+Connected C2 pin 1 to GND.
+Connected C2 pin 2 to GND.
+Updated C2 unit metadata.
+Added D1 (footprint 'LED_SMD:LED_0805_2012Metric').
+Changed REF** reference designator to D1.
+Changed D1 value from LED_0805_2012Metric to LED.
+Updated D1 symbol association from  to /7b26dda0-533a-4e98-a478-bcd1c9c5f495.
+Updated D1 fields.
+Updated D1 sheetname to '/'.
+Updated D1 sheetfile to 'work.kicad_sch'.
+Updated D1 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Add net Net-(D1-K).
+Connected D1 pin 1 to Net-(D1-K).
+Add net Net-(D1-A).
+Connected D1 pin 2 to Net-(D1-A).
+Updated D1 unit metadata.
+Added D2 (footprint 'LED_SMD:LED_0805_2012Metric').
+Changed REF** reference designator to D2.
+Changed D2 value from LED_0805_2012Metric to LED.
+Updated D2 symbol association from  to /8ddb1444-dfe5-4aaa-aa64-31f6567531bd.
+Updated D2 fields.
+Updated D2 sheetname to '/'.
+Updated D2 sheetfile to 'work.kicad_sch'.
+Updated D2 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Add net Net-(D2-A).
+Connected D2 pin 2 to Net-(D2-A).
+Add net unconnected-(D2-K-Pad1).
+Connected D2 pin 1 to unconnected-(D2-K-Pad1).
+Updated D2 unit metadata.
+Updated C2 sheetfile to 'work.kicad_sch'.
+Added D3 (footprint 'LED_SMD:LED_0805_2012Metric').
+Changed REF** reference designator to D3.
+Changed D3 value from LED_0805_2012Metric to LED.
+Updated D3 symbol association from  to /08b945a1-343e-46cf-a7a8-d028eb21acad.
+Updated D3 fields.
+Updated D3 sheetname to '/'.
+Updated D3 sheetfile to 'work.kicad_sch'.
+Updated D3 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Add net unconnected-(D3-K-Pad1).
+Connected D3 pin 1 to unconnected-(D3-K-Pad1).
+Add net Net-(D3-A).
+Connected D3 pin 2 to Net-(D3-A).
+Updated D3 unit metadata.
+Added D4 (footprint 'LED_SMD:LED_0805_2012Metric').
+Changed REF** reference designator to D4.
+Changed D4 value from LED_0805_2012Metric to LED.
+Updated D4 symbol association from  to /d2da6eb9-3721-4f05-abb0-5975639a345e.
+Updated D4 fields.
+Updated D4 sheetname to '/'.
+Updated D4 sheetfile to 'work.kicad_sch'.
+Updated D4 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Add net Net-(D4-A).
+Connected D4 pin 2 to Net-(D4-A).
+Connected D4 pin 1 to Net-(D1-K).
+Updated D4 unit metadata.
+Added D5 (footprint 'LED_SMD:LED_0805_2012Metric').
+Changed REF** reference designator to D5.
+Changed D5 value from LED_0805_2012Metric to LED.
+Updated D5 symbol association from  to /bcaae7f0-159b-4e80-8b96-0f1f23a03ca2.
+Updated D5 fields.
+Updated D5 sheetname to '/'.
+Updated D5 sheetfile to 'work.kicad_sch'.
+Updated D5 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Connected D5 pin 1 to Net-(D1-K).
+Add net Net-(D5-A).
+Connected D5 pin 2 to Net-(D5-A).
+Updated D5 unit metadata.
+Added D6 (footprint 'LED_SMD:LED_0805_2012Metric').
+Changed REF** reference designator to D6.
+Changed D6 value from LED_0805_2012Metric to LED.
+Updated D6 symbol association from  to /4e89cad4-3a8d-4efe-829a-88b9f83932b5.
+Updated D6 fields.
+Updated D6 sheetname to '/'.
+Updated D6 sheetfile to 'work.kicad_sch'.
+Updated D6 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Connected D6 pin 1 to Net-(D1-K).
+Add net Net-(D6-A).
+Connected D6 pin 2 to Net-(D6-A).
+Updated D6 unit metadata.
+Added D7 (footprint 'LED_SMD:LED_0805_2012Metric').
+Changed REF** reference designator to D7.
+Changed D7 value from LED_0805_2012Metric to LED.
+Updated D7 symbol association from  to /6a65b2de-64a9-4817-bc37-212218e50219.
+Updated D7 fields.
+Updated D7 sheetname to '/'.
+Updated D7 sheetfile to 'work.kicad_sch'.
+Updated D7 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Add net Net-(D7-A).
+Connected D7 pin 2 to Net-(D7-A).
+Connected D7 pin 1 to Net-(D1-K).
+Updated D7 unit metadata.
+Added D8 (footprint 'LED_SMD:LED_0805_2012Metric').
+Changed REF** reference designator to D8.
+Changed D8 value from LED_0805_2012Metric to LED.
+Updated D8 symbol association from  to /16292823-80cb-4304-93fc-cad889eab1f6.
+Updated D8 fields.
+Updated D8 sheetname to '/'.
+Updated D8 sheetfile to 'work.kicad_sch'.
+Updated D8 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Connected D8 pin 1 to Net-(D1-K).
+Add net Net-(D8-A).
+Connected D8 pin 2 to Net-(D8-A).
+Updated D8 unit metadata.
+Added BT1 (footprint 'Battery:BatteryHolder_Keystone_1058_1x2032').
+Added D9 (footprint 'LED_SMD:LED_0805_2012Metric').
+Changed REF** reference designator to D9.
+Changed D9 value from LED_0805_2012Metric to LED.
+Updated D9 symbol association from  to /362c770e-1afa-429e-a33b-cdc1f8a129de.
+Updated D9 fields.
+Updated D9 sheetname to '/'.
+Updated D9 sheetfile to 'work.kicad_sch'.
+Updated D9 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Add net Net-(D9-A).
+Connected D9 pin 2 to Net-(D9-A).
+Connected D9 pin 1 to Net-(D1-K).
+Updated D9 unit metadata.
+Changed REF** reference designator to BT1.
+Added D10 (footprint 'LED_SMD:LED_0805_2012Metric').
+Changed REF** reference designator to D10.
+Changed D10 value from LED_0805_2012Metric to LED.
+Updated D10 symbol association from  to /4f1cc04e-74d6-4280-be4f-86ac5ca286ef.
+Updated D10 fields.
+Updated D10 sheetname to '/'.
+Updated D10 sheetfile to 'work.kicad_sch'.
+Updated D10 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Connected D10 pin 1 to Net-(D1-K).
+Add net Net-(D10-A).
+Connected D10 pin 2 to Net-(D10-A).
+Updated D10 unit metadata.
+Changed BT1 value from BatteryHolder_Keystone_1058_1x2032 to Battery_Cell.
+Added R1 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Changed REF** reference designator to R1.
+Changed R1 value from R_0805_2012Metric to 1K.
+Updated R1 symbol association from  to /57ce6241-ee08-41e2-b926-31d2f6dcd6bc.
+Updated R1 fields.
+Updated R1 sheetname to '/'.
+Updated R1 sheetfile to 'work.kicad_sch'.
+Updated R1 footprint filters to 'R_*'.
+Connected R1 pin 2 to GND.
+Add net Net-(U1-DISCH).
+Connected R1 pin 1 to Net-(U1-DISCH).
+Updated R1 unit metadata.
+Updated BT1 symbol association from  to /98e661a9-2571-4b43-8c88-cf804b56fe2d.
+Added R2 (footprint 'Resistor_SMD:R_0805_2012Metric').
+Changed REF** reference designator to R2.
+Changed R2 value from R_0805_2012Metric to 330.
+Updated R2 symbol association from  to /476d695a-7eff-4a5b-adea-e179e7a82ec0.
+Updated R2 fields.
+Updated R2 sheetname to '/'.
+Updated R2 sheetfile to 'work.kicad_sch'.
+Updated R2 footprint filters to 'R_*'.
+Add net unconnected-(R2-Pad2).
+Connected R2 pin 2 to unconnected-(R2-Pad2).
+Connected R2 pin 1 to Net-(D1-K).
+Updated R2 unit metadata.
+Updated BT1 fields.
+Added RV1 (footprint 'Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical').
+Changed REF** reference designator to RV1.
+Changed RV1 value from Potentiometer_Bourns_3386P_Vertical to R_Potentiometer.
+Updated RV1 symbol association from  to /7baba657-d6ea-4f55-82c3-971fad31d50c.
+Updated RV1 fields.
+Updated RV1 sheetname to '/'.
+Updated RV1 sheetfile to 'work.kicad_sch'.
+Updated RV1 footprint filters to 'Potentiometer*'.
+Connected RV1 pin 3 to Net-(C1-Pad1).
+Add net Net-(U1-THRES).
+Connected RV1 pin 2 to Net-(U1-THRES).
+Connected RV1 pin 1 to Net-(U1-DISCH).
+Updated RV1 unit metadata.
+Updated BT1 sheetname to '/'.
+Added SW1 (footprint 'Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q').
+Changed REF** reference designator to SW1.
+Changed SW1 value from SW_Slide_SPDT_Straight_CK_OS102011MS2Q to SW_SPDT.
+Updated SW1 symbol association from  to /20a11b41-0c4c-448d-8376-04457cdad47c.
+Updated SW1 fields.
+Updated SW1 sheetname to '/'.
+Updated SW1 sheetfile to 'work.kicad_sch'.
+Add net unconnected-(SW1-C-Pad3).
+Connected SW1 pin 3 to unconnected-(SW1-C-Pad3).
+Connected SW1 pin 1 to GND.
+Connected SW1 pin 2 to Net-(BT1-+).
+Updated SW1 unit metadata.
+Updated BT1 sheetfile to 'work.kicad_sch'.
+Added U1 (footprint 'Package_SO:SOIC-8_3.9x4.9mm_P1.27mm').
+Changed REF** reference designator to U1.
+Changed U1 value from SOIC-8_3.9x4.9mm_P1.27mm to ICM7555xB.
+Updated U1 symbol association from  to /cfff5bf6-a4d9-4178-baf0-ece22b61e2f0.
+Updated U1 fields.
+Updated U1 sheetname to '/'.
+Updated U1 sheetfile to 'work.kicad_sch'.
+Updated U1 footprint filters to 'SOIC*3.9x4.9mm*P1.27mm*'.
+Connected U1 pin 4 to GND.
+Connected U1 pin 1 to GND.
+Connected U1 pin 8 to GND.
+Connected U1 pin 2 to Net-(U1-THRES).
+Add net unconnected-(U1-CONT-Pad5).
+Connected U1 pin 5 to unconnected-(U1-CONT-Pad5).
+Connected U1 pin 6 to Net-(U1-THRES).
+Add net /CLK.
+Connected U1 pin 3 to /CLK.
+Connected U1 pin 7 to Net-(U1-DISCH).
+Updated U1 unit metadata.
+Add net GND.
+Added U2 (footprint 'Package_SO:SOIC-8_3.9x4.9mm_P1.27mm').
+Changed REF** reference designator to U2.
+Changed U2 value from SOIC-8_3.9x4.9mm_P1.27mm to 4017.
+Updated U2 symbol association from  to /d34730ec-0291-409e-8dec-860c47594e83.
+Updated U2 fields.
+Updated U2 sheetname to '/'.
+Updated U2 sheetfile to 'work.kicad_sch'.
+Updated U2 footprint filters to 'DIP?16*'.
+Connected U2 pin 1 to Net-(D6-A).
+Connected U2 pin 2 to Net-(D2-A).
+Connected U2 pin 7 to Net-(D4-A).
+Connected U2 pin 8 to GND.
+Connected U2 pin 5 to Net-(D7-A).
+Connected U2 pin 3 to Net-(D1-A).
+Connected U2 pin 4 to Net-(D3-A).
+Connected U2 pin 6 to Net-(D8-A).
+Updated U2 unit metadata.
+Error: U2 pad 14 not found in Package_SO:SOIC-8_3.9x4.9mm_P1.27mm.
+Error: U2 pad 15 not found in Package_SO:SOIC-8_3.9x4.9mm_P1.27mm.
+Error: U2 pad 16 not found in Package_SO:SOIC-8_3.9x4.9mm_P1.27mm.
+Error: U2 pad 10 not found in Package_SO:SOIC-8_3.9x4.9mm_P1.27mm.
+Error: U2 pad 9 not found in Package_SO:SOIC-8_3.9x4.9mm_P1.27mm.
+Error: U2 pad 11 not found in Package_SO:SOIC-8_3.9x4.9mm_P1.27mm.
+Error: U2 pad 13 not found in Package_SO:SOIC-8_3.9x4.9mm_P1.27mm.
+Error: U2 pad 12 not found in Package_SO:SOIC-8_3.9x4.9mm_P1.27mm.
+
+
+Info: Total warnings: 0, errors: 8.
